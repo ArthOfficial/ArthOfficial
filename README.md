@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1100&color=22D3EE&center=true&vCenter=true&width=900&lines=Building+AI-Powered+Workspaces;Full-Stack+Developer+%26+Product+Builder;AI+Workflows+%C2%B7+Automation+%C2%B7+Systems" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1100&color=22D3EE&center=true&vCenter=true&width=900&lines=Building+AI-Powered+Workspaces;Frontend+Developer+%26+UI+Builder;AI+Workflows+%C2%B7+Automation+%C2%B7+Systems+%C2%B7+Learner" alt="Typing SVG">
 </p>
 
 ---
