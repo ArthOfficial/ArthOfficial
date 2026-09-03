@@ -39,7 +39,6 @@ Through **KryinLabs**, I'm building software around practical AI and developer w
 <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-11191C?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript"></a>
 <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-11191C?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python"></a>
 <a href="https://isocpp.org/"><img src="https://img.shields.io/badge/C%2B%2B-11191C?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++"></a>
-<a href="https://www.php.net/"><img src="https://img.shields.io/badge/PHP-11191C?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP"></a>
 </p>
 
 ### Frontend
@@ -55,9 +54,7 @@ Through **KryinLabs**, I'm building software around practical AI and developer w
 
 <p>
 <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-11191C?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js"></a>
-<a href="https://laravel.com/"><img src="https://img.shields.io/badge/Laravel-11191C?style=for-the-badge&logo=laravel&logoColor=FF2D20" alt="Laravel"></a>
 <a href="https://www.mysql.com/"><img src="https://img.shields.io/badge/MySQL-11191C?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL"></a>
-<a href="https://www.mongodb.com/"><img src="https://img.shields.io/badge/MongoDB-11191C?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB"></a>
 <a href="https://supabase.com/"><img src="https://img.shields.io/badge/Supabase-11191C?style=for-the-badge&logo=supabase&logoColor=3FCF8E" alt="Supabase"></a>
 <a href="https://firebase.google.com/"><img src="https://img.shields.io/badge/Firebase-11191C?style=for-the-badge&logo=firebase&logoColor=FFCA28" alt="Firebase"></a>
 <a href="https://vercel.com/"><img src="https://img.shields.io/badge/Vercel-11191C?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Vercel"></a>
@@ -69,6 +66,8 @@ Through **KryinLabs**, I'm building software around practical AI and developer w
 <a href="https://www.langchain.com/langgraph"><img src="https://img.shields.io/badge/LangGraph-11191C?style=for-the-badge&logo=langchain&logoColor=FFFFFF" alt="LangGraph"></a>
 <a href="https://openai.com/"><img src="https://img.shields.io/badge/OpenAI-11191C?style=for-the-badge&logo=openai&logoColor=FFFFFF" alt="OpenAI"></a>
 <a href="https://ai.google.dev/"><img src="https://img.shields.io/badge/Gemini-11191C?style=for-the-badge&logo=google&logoColor=FFFFFF" alt="Google Gemini"></a>
+<a href="https://www.langchain.com/"><img src="https://img.shields.io/badge/LangChain-11191C?style=for-the-badge&logo=langchain&logoColor=FFFFFF" alt="LangChain"></a>
+
 </p>
 
 ### Systems · Tools · Infrastructure
@@ -76,8 +75,8 @@ Through **KryinLabs**, I'm building software around practical AI and developer w
 <p>
 <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-11191C?style=for-the-badge&logo=git&logoColor=F05032" alt="Git"></a>
 <a href="https://github.com/"><img src="https://img.shields.io/badge/GitHub-11191C?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"></a>
-<a href="https://www.linux.org/"><img src="https://img.shields.io/badge/Linux-11191C?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux"></a>
 <a href="https://code.visualstudio.com/"><img src="https://img.shields.io/badge/VS_Code-11191C?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" alt="VS Code"></a>
+<a href="https://antigravity.google/"><img src="https://img.shields.io/badge/Antigravity-11191C?style=for-the-badge&logo=antigravity&logoColor=007ACC" alt="AntiGravity"></a>
 </p>
 
 ## 🚀 Selected Projects
