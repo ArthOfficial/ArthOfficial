@@ -20,8 +20,6 @@ Through **KryinLabs**, I'm building software around practical AI and developer w
 
 ## 🧠 Knowledge & Tools
 
-*Click a technology to visit its official website or documentation.*
-
 ### Languages & Core
 
 <p>
