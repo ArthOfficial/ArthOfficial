@@ -18,14 +18,6 @@ Through **KryinLabs**, I'm building software around practical AI and developer w
 
 > **Build it. Understand it. Ship it. Improve it.**
 
-## ⚡ Currently Building
-
-**Kryin Office** — an AI workspace focused on connecting models, workflows and automation into one practical environment.
-
-`LangGraph` `AI APIs` `TypeScript` `React` `Supabase`
-
-*Private · Active development*
-
 ## 🧠 Knowledge & Tools
 
 *Click a technology to visit its official website or documentation.*
@@ -79,7 +71,10 @@ Through **KryinLabs**, I'm building software around practical AI and developer w
 <a href="https://antigravity.google/"><img src="https://img.shields.io/badge/Antigravity-11191C?style=for-the-badge&logo=antigravity&logoColor=007ACC" alt="AntiGravity"></a>
 </p>
 
-## 🚀 Selected Projects
+<details>
+<summary><h2>Projects &amp; Certificates</h2></summary>
+
+### 🚀 Selected Projects
 
 <details>
 <summary><strong>01 · Kryin Office</strong> — AI Workspace</summary>
@@ -147,7 +142,7 @@ Discord bots, community automation, Minecraft server ecosystems, web panels, rol
 `Discord.js` `Node.js` `MongoDB` `APIs` `Automation`
 </details>
 
-## 🏅 Certificates & Credentials
+### 🏅 Certificates & Credentials
 
 <details>
 <summary><strong>01 · AMD Developer Hackathon — ACT II</strong></summary>
@@ -165,6 +160,8 @@ Discord bots, community automation, Minecraft server ecosystems, web panels, rol
 </details>
 
 > More verified certificates and credentials will be added here as they are completed.
+
+</details>
 
 ## 🧭 Currently Exploring
 
