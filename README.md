@@ -69,8 +69,10 @@ Through **KryinLabs**, I'm building software around practical AI and developer w
 <a href="https://antigravity.google/"><img src="https://img.shields.io/badge/Antigravity-11191C?style=for-the-badge&logo=antigravity&logoColor=007ACC" alt="AntiGravity"></a>
 </p>
 
+---
+
 <details>
-<summary><h2>Projects &amp; Certificates</h2></summary>
+<summary><strong>Projects &amp; Certificates</strong></summary>
 
 ### 🚀 Selected Projects
 
