@@ -72,7 +72,7 @@ Through **KryinLabs**, I'm building software around practical AI and developer w
 ---
 
 <details>
-<summary><strong>Projects &amp; Certificates</strong></summary>
+<summary><h3>Projects &amp; Certificates</h3></summary>
 
 ### 🚀 Selected Projects
 
