@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/arth-github-2026.svg" alt="ARTH â€” GitHub 2026" width="100%">
+  <img src="./assets/arth-github-2026.svg" alt="ARTH — GitHub 2026" width="100%">
 </p>
 
 <p align="center">
@@ -14,11 +14,11 @@
 
 ---
 
-## ðŸš€ About Me
+## 🚀 About Me
 
-**Arth (Narco)** â€” full-stack developer and systems builder from India, studying at **Engineering College Bikaner (ECB)**.
+**Arth (Narco)** — full-stack developer and systems builder from India, studying at **Engineering College Bikaner (ECB)**.
 
-I started with Discord communities, Minecraft ecosystems, and automation, then expanded into full-stack SaaS platforms, self-hosted campus tools, cloud infrastructure, and agentic AI workflows. I enjoy owning the whole stack â€” from crisp interactive UIs and APIs to database security, CI/CD, and production reliability.
+I started with Discord communities, Minecraft ecosystems, and automation, then expanded into full-stack SaaS platforms, self-hosted campus tools, cloud infrastructure, and agentic AI workflows. I enjoy owning the whole stack — from crisp interactive UIs and APIs to database security, CI/CD, and production reliability.
 
 Through **[KryinLabs](https://github.com/Kryin-Labs)**, I build practical AI workspaces and developer tools including **KryinCraftPanel**, **Kryin Office**, **KryinEphor**, and **Supabase-Pinger**.
 
@@ -26,22 +26,22 @@ Through **[KryinLabs](https://github.com/Kryin-Labs)**, I build practical AI wor
 
 ---
 
-## â­ Featured Public Projects
+## ⭐ Featured Public Projects
 
 | Project | What It Does | Core Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **[KryinCraftPanel](https://github.com/Kryin-Labs/KryinCraftPanel)** | Mobile-first Minecraft server management dashboard with Termux/Android node agent, live console, file manager & backups | `Next.js` `Supabase` `TypeScript` `Python` | [Live App](https://kryincraftpanel.vercel.app) Â· [Repo](https://github.com/Kryin-Labs/KryinCraftPanel) |
+| **[KryinCraftPanel](https://github.com/Kryin-Labs/KryinCraftPanel)** | Mobile-first Minecraft server management dashboard with Termux/Android node agent, live console, file manager & backups | `Next.js` `Supabase` `TypeScript` `Python` | [Live App](https://kryincraftpanel.vercel.app) · [Repo](https://github.com/Kryin-Labs/KryinCraftPanel) |
 | **[Supabase-Pinger](https://github.com/ArthOfficial/Supabase-Pinger)** | Zero-downtime keep-alive web dashboard & auto GitHub Actions workflow generator with anti-60-day inactivity protection | `Node.js` `GitHub Actions` `Supabase` | [Repo](https://github.com/ArthOfficial/Supabase-Pinger) |
 | **[Advanced Attendance System](https://github.com/ArthOfficial/Advanced-Attendance-System)** | Self-hosted, offline-capable university attendance & analytics platform with dynamic QR check-in and RBAC | `Next.js` `FastAPI` `PostgreSQL` `Docker` | [Repo](https://github.com/ArthOfficial/Advanced-Attendance-System) |
-| **[Balance Guild](https://github.com/ArthOfficial/balance-guild)** | Official Minecraft Java PvP practice server platform with live status, community forum, voting & staff tools | `Node.js` `SQLite` `JavaScript` | [Server](https://balancedguild.com) Â· [Repo](https://github.com/ArthOfficial/balance-guild) |
-| **[TurboC++ Online](https://github.com/ArthOfficial/TurboC-Online_)** | Ad-free Turbo C++ 3.2 running directly in the browser with instant C++ file import & live code injection | `WebAssembly` `JS-DOS` `DOSBox` | [Live App](https://turbocplus.vercel.app/) Â· [Repo](https://github.com/ArthOfficial/TurboC-Online_) |
+| **[Balance Guild](https://github.com/ArthOfficial/balance-guild)** | Official Minecraft Java PvP practice server platform with live status, community forum, voting & staff tools | `Node.js` `SQLite` `JavaScript` | [Server](https://balancedguild.com) · [Repo](https://github.com/ArthOfficial/balance-guild) |
+| **[TurboC++ Online](https://github.com/ArthOfficial/TurboC-Online_)** | Ad-free Turbo C++ 3.2 running directly in the browser with instant C++ file import & live code injection | `WebAssembly` `JS-DOS` `DOSBox` | [Live App](https://turboc-eosin.vercel.app) · [Repo](https://github.com/ArthOfficial/TurboC-Online_) |
 | **[Turbo-Kryin-Caption](https://github.com/ArthOfficial/Turbo-Kryin-Caption)** | High-speed agentic video captioning & scene intelligence pipeline (AMD Developer Hackathon) | `Gemini` `Gemma` `Python` `AI Agents` | [Repo](https://github.com/ArthOfficial/Turbo-Kryin-Caption) |
 | **[Kryin Local File Hub](https://github.com/ArthOfficial/KryinLocalFile)** | High-speed LAN file storage server with chunked streaming uploads and Windows background service | `Node.js` `LAN` `Windows` | [Repo](https://github.com/ArthOfficial/KryinLocalFile) |
-| **[My Portfolio](https://github.com/ArthOfficial/My-Portfolio)** | Cinematic, animation-rich web developer portfolio with Canvas preloader, ASCII wave hero & magnetic cursor | `React` `TypeScript` `Vite` `Tailwind` | [Live Site](https://arth-hub.vercel.app/) Â· [Repo](https://github.com/ArthOfficial/My-Portfolio) |
+| **[My Portfolio](https://github.com/ArthOfficial/My-Portfolio)** | Cinematic, animation-rich web developer portfolio with Canvas preloader, ASCII wave hero & magnetic cursor | `React` `TypeScript` `Vite` `Tailwind` | [Live Site](https://arth-hub.vercel.app/) · [Repo](https://github.com/ArthOfficial/My-Portfolio) |
 
 ---
 
-## ðŸ§  Tech Stack & Tools
+## 🧠 Tech Stack & Tools
 
 ### Languages & Core
 <p>
@@ -62,7 +62,7 @@ Through **[KryinLabs](https://github.com/Kryin-Labs)**, I build practical AI wor
 <a href="https://flutter.dev/"><img src="https://img.shields.io/badge/Flutter-11191C?style=for-the-badge&logo=flutter&logoColor=02569B" alt="Flutter"></a>
 </p>
 
-### Backend Â· Data Â· Cloud
+### Backend · Data · Cloud
 <p>
 <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-11191C?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js"></a>
 <a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-11191C?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI"></a>
@@ -73,7 +73,7 @@ Through **[KryinLabs](https://github.com/Kryin-Labs)**, I build practical AI wor
 <a href="https://vercel.com/"><img src="https://img.shields.io/badge/Vercel-11191C?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Vercel"></a>
 </p>
 
-### AI Â· Automation Â· Workflow Engineering
+### AI · Automation · Workflow Engineering
 <p>
 <a href="https://www.langchain.com/langgraph"><img src="https://img.shields.io/badge/LangGraph-11191C?style=for-the-badge&logo=langchain&logoColor=FFFFFF" alt="LangGraph"></a>
 <a href="https://ai.google.dev/"><img src="https://img.shields.io/badge/Gemini-11191C?style=for-the-badge&logo=google&logoColor=4285F4" alt="Google Gemini"></a>
@@ -87,20 +87,20 @@ Through **[KryinLabs](https://github.com/Kryin-Labs)**, I build practical AI wor
 <details>
 <summary><h3>Deep Dive: KryinLabs Projects &amp; Hackathon Credentials</h3></summary>
 
-### ðŸ—ï¸ Additional &amp; Private Work
+### 🏗️ Additional &amp; Private Work
 
 <details>
-<summary><strong>01 Â· Kryin Office</strong> â€” AI Workspace</summary>
+<summary><strong>01 · Kryin Office</strong> — AI Workspace</summary>
 <br>
 <p align="center"><img src="./assets/projects/kryin-office.svg" alt="Kryin Office project banner" width="100%"></p>
 
 An AI workspace focused on connecting models, LangGraph agents, and team workflows into one practical environment.
 
-`LangGraph` `Next.js` `TypeScript` `Supabase` Â· **Private Â· Active development**
+`LangGraph` `Next.js` `TypeScript` `Supabase` · **Private · Active development**
 </details>
 
 <details>
-<summary><strong>02 Â· EduNex / KryinEphor</strong> â€” Multi-Tenant School SaaS</summary>
+<summary><strong>02 · EduNex / KryinEphor</strong> — Multi-Tenant School SaaS</summary>
 <br>
 <p align="center"><img src="./assets/projects/edunex.svg" alt="Edunex project banner" width="100%"></p>
 
@@ -110,38 +110,38 @@ Production multi-tenant school management SaaS featuring 7-role RBAC, 54-table P
 </details>
 
 <details>
-<summary><strong>03 Â· Parental Monitoring</strong> â€” Digital Safety</summary>
+<summary><strong>03 · Parental Monitoring</strong> — Digital Safety</summary>
 <br>
 <p align="center"><img src="./assets/projects/parental-monitoring.svg" alt="Parental Monitoring project banner" width="100%"></p>
 
 Device visibility, alerts, background startup automation, and remote connectivity built with Node.js and Firebase.
 
-`JavaScript` `Firebase` `Node.js` `Automation` Â· [â†— View Repository](https://github.com/ArthOfficial/Parental-Monitoring)
+`JavaScript` `Firebase` `Node.js` `Automation` · [↗ View Repository](https://github.com/ArthOfficial/Parental-Monitoring)
 </details>
 
 <details>
-<summary><strong>04 Â· Advanced Attendance System</strong> â€” SmartCampus</summary>
+<summary><strong>04 · Advanced Attendance System</strong> — SmartCampus</summary>
 <br>
 <p align="center"><img src="./assets/projects/advanced-attendance.svg" alt="Advanced Attendance System project banner" width="100%"></p>
 
 Self-hosted dynamic QR attendance platform with offline resilience, FastAPI backend, PostgreSQL, and Next.js PWA.
 
-`Next.js` `FastAPI` `PostgreSQL` `Docker` Â· [â†— View Repository](https://github.com/ArthOfficial/Advanced-Attendance-System)
+`Next.js` `FastAPI` `PostgreSQL` `Docker` · [↗ View Repository](https://github.com/ArthOfficial/Advanced-Attendance-System)
 </details>
 
-### ðŸ… Certificates &amp; Credentials
+### 🏅 Certificates &amp; Credentials
 
 <details>
-<summary><strong>01 Â· AMD Developer Hackathon â€” ACT II</strong></summary>
+<summary><strong>01 · AMD Developer Hackathon — ACT II</strong></summary>
 <br>
 
 <p align="center">
   <img src="./assets/certificates/AMD%20Developer%20Hackathon_%20ACT%20II-certificate_page-0001.jpg" alt="AMD Developer Hackathon ACT II certificate" width="760">
 </p>
 
-**Issuer:** LabLab Â· NativelyAI  
+**Issuer:** LabLab · NativelyAI  
 **Event:** AMD Developer Hackathon: ACT II  
-**Dates:** Jul 6 â€“ 13, 2026  
+**Dates:** Jul 6 – 13, 2026  
 **Credential ID:** `CMSR98A9V02E1S601DDRU0DQC`
 
 </details>
@@ -150,18 +150,18 @@ Self-hosted dynamic QR attendance platform with offline resilience, FastAPI back
 
 ---
 
-## ðŸ§­ Currently Exploring
+## 🧭 Currently Exploring
 
-`AI Agents` Â· `LangGraph` Â· `Distributed Systems` Â· `Cloud Security` Â· `C++` Â· `Rust/WASM`
+`AI Agents` · `LangGraph` · `Distributed Systems` · `Cloud Security` · `C++` · `Rust/WASM`
 
 <p align="center">
-  <a href="https://github.com/ArthOfficial"><strong>â—‰ GitHub</strong></a>
+  <a href="https://github.com/ArthOfficial"><strong>◉ GitHub</strong></a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://arth-hub.vercel.app/"><strong>â—ˆ Portfolio</strong></a>
+  <a href="https://arth-hub.vercel.app/"><strong>◈ Portfolio</strong></a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/Kryin-Labs"><strong>â—† KryinLabs</strong></a>
+  <a href="https://github.com/Kryin-Labs"><strong>◆ KryinLabs</strong></a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="mailto:purohitarthbkn@gmail.com"><strong>âœ‰ Email</strong></a>
+  <a href="mailto:purohitarthbkn@gmail.com"><strong>✉ Email</strong></a>
 </p>
 
 <p align="center"><sub>Built, shipped, and continuously improved from India.</sub></p>
